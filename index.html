@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تركيب زجاج سكوريت بالمدينة المنورة | جودة وضمان</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #0d47a1; /* أزرق ملكي يوحي بالثقة */
+            --accent-color: #ffb300; /* أصفر ذهبي للفت الانتباه */
+            --text-dark: #212121;
+            --bg-light: #f5f5f5;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tajawal', sans-serif; }
+        body { background-color: white; color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+        
+        /* الهيدر */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-size: 1.5rem; font-weight: 900; color: var(--primary-color); }
+        .call-now { background: var(--primary-color); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .call-now:hover { background: var(--accent-color); color: var(--text-dark); }
+
+        /* قسم الهيرو (الواجهة) */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?q=80&w=1500&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 20px; margin-top: 60px;
+        }
+        .hero-content h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero-content p { font-size: 1.5rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto; }
+
+        /* المميزات */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--primary-color); margin-bottom: 10px; }
+        .section-title .divider { width: 80px; height: 4px; background: var(--accent-color); margin: 0 auto; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .service-card { background: var(--bg-light); padding: 40px; border-radius: 10px; text-align: center; transition: 0.3s; border-bottom: 4px solid transparent; }
+        .service-card:hover { transform: translateY(-10px); border-bottom-color: var(--primary-color); }
+        .service-card i { font-size: 3rem; color: var(--primary-color); margin-bottom: 20px; }
+
+        /* قسم التواصل الاجتماعي */
+        .cta-section { background: var(--primary-color); color: white; text-align: center; padding: 60px 20px; }
+        .cta-btn { background: var(--accent-color); color: var(--text-dark); padding: 15px 40px; border-radius: 50px; font-size: 1.3rem; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 20px; }
+
+        /* الأزرار العائمة */
+        .floating-buttons { position: fixed; bottom: 20px; left: 20px; z-index: 1000; display: flex; flex-direction: column; gap: 10px; }
+        .float-btn { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: 0.3s; text-decoration: none; }
+        .wa { background: #25d366; }
+        .ph { background: var(--primary-color); }
+        .float-btn:hover { transform: scale(1.1); }
+
+        footer { background: #1a1a1a; color: #888; text-align: center; padding: 20px; }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2rem; }
+            .hero-content p { font-size: 1.1rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">سكوريت المدينة</div>
+        <a href="tel:0561106859" class="call-now">اتصل الآن</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>أفضل فني تركيب زجاج سكوريت بالمدينة المنورة</h1>
+            <p>تركيب واجهات المحلات، كبائن الشاور، الدرابزين، والمكاتب بأعلى جودة وأقل الأسعار.</p>
+            <a href="https://wa.me/966561106859" class="cta-btn">اطلب عرض سعر الآن</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>خدماتنا</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-store"></i>
+                <h3>واجهات المحلات</h3>
+                <p>تركيب واجهات زجاجية للمحلات التجارية والمطاعم بأحدث التصاميم.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-shower"></i>
+                <h3>كبائن شاور</h3>
+                <p>تصميم وتركيب كبائن شاور زجاجية عصرية تناسب جميع مساحات الحمامات.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>قواطع مكتبية</h3>
+                <p>تقسيم المكاتب والشركات بزجاج السكوريت لإعطاء مظهر احترافي وواسع.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>ضمان وجودة</h3>
+                <p>نستخدم أفضل أنواع الزجاج والإكسسوارات مع ضمان كامل على التركيب.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>نصلكم في جميع أحياء المدينة المنورة</h2>
+        <p>خدمة سريعة، دقة في المواعيد، وخبرة طويلة في مجال الزجاج.</p>
+        <a href="tel:0561106859" class="cta-btn">اتصل بنا: 0561106859</a>
+    </section>
+
+    <footer>
+        <p>© 2026 جميع الحقوق محفوظة لـ تركيب زجاج سكوريت المدينة المنورة</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/966561106859" class="float-btn wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:0561106859" class="float-btn ph"><i class="fas fa-phone"></i></a>
+    </div>
+
+</body>
+</html>
